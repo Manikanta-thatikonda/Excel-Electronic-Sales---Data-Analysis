@@ -1,25 +1,24 @@
+
 # Electronics Sales Analytics Using Excel
-youtube link for my project presentation : https://youtu.be/rBkWCzV6Jjo?si=C8uJzm2j-hDOG2Kd
 
 ## About the Project
 
-This project focuses on analysing electronics sales data using Microsoft Excel. The aim is to understand sales performance, customer behaviour, product demand and delivery patterns through data analysis and an interactive dashboard.
+This project focuses on analysing electronics sales data using Microsoft Excel. It explores customer details, product performance, order trends, discounts and delivery information to understand overall sales performance and customer behaviour.
 
 ## Dataset
 
-The dataset contains 600 sales records, customer details, product information, order dates, prices, quantities, discounts and delivery details.
+The dataset contains 500 sales records with 19 columns covering customer information, order details, product information, pricing, quantities, coupon codes and delivery charges.
 
 ## Analysis
 
-I worked on data preparation, calculated columns and KPI analysis. I also analysed top customers, popular products, city-wise sales, coupon usage and monthly sales by gender. Charts and an interactive dashboard were created to present the results clearly.
+I used Excel to analyse customer activity, identify top customers, compare product sales, track monthly sales and understand order and delivery patterns. I also calculated important KPIs, created PivotTables and developed an interactive dashboard to present the key findings.
 
 ## Skills Used
 
-Microsoft Excel, Data Cleaning, Excel Formulas, IF, SUMIF, COUNTIF, INDEX, MATCH, PivotTables, Charts, KPI Cards and Dashboard Design.
+Microsoft Excel, Excel Formulas, Data Cleaning, PivotTables, Aggregate Functions, Charts, Data Visualization, KPI Analysis, Slicers and Dashboard Creation.
 
 ## Outcome
 
-This project gave me practical experience in analysing sales data, creating meaningful reports and presenting business insights through Excel dashboards. It helped me understand how Excel can turn raw data into useful information for business decisions.
+This project gave me practical experience in analysing sales data and creating interactive dashboards using Excel. It helped me understand how raw data can be organised, analysed and converted into meaningful business insights.
 
-**Tool Used:** Microsoft Excel
-
+**Tools:** Microsoft Excel
